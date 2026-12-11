@@ -13,7 +13,7 @@ if defined JAVA_HOME (
     set "JAVA_EXE=java"
     where java >nul 2>nul
     if errorlevel 1 (
-        echo Java maybe was not found. Install JDK 25 and set JAVA_HOME or add java to PATH.
+        echo Java was not found. Install JDK 25 and set JAVA_HOME or add java to PATH.
         exit /b 1
     )
 )

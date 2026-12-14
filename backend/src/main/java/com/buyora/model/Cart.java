@@ -14,6 +14,7 @@ public class Cart {
     private Long id;
 
     @OneToOne(fetch = FetchType.LAZY)
+    
     @JoinColumn(name = "user_id", unique = true)
     private User user;
 

@@ -11,7 +11,7 @@ if defined JAVA_HOME (
     )
 ) else (
     set "JAVA_EXE=java"
-    where java >nul null2>nul
+    where java >nul 2>nul
     if errorlevel 1 (
         
         echo Java was not found. Install JDK 25 and set JAVA_HOME or add java to PATH.

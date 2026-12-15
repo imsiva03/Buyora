@@ -10,7 +10,7 @@ if defined JAVA_HOME (
         exit /b 1
     )
 ) else (
-    set "JAVA_EXE=java"
+    set "JAVA_EXE=java" siva
     where java >nul 2>nul
     if errorlevel 1 (
         

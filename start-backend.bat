@@ -6,7 +6,7 @@ echo ======================================================================
 if defined JAVA_HOME (
     set "JAVA_EXE=%JAVA_HOME%\bin\java.exe"
     if not exist "%JAVA_EXE%" (
-        echo JAVA_HOME does not point to a valid JDK: "%JAVA_HOME%"
+        echo JAVA_HOME does not and point to a valid JDK: "%JAVA_HOME%"
         exit /b 1
     )
 ) else (

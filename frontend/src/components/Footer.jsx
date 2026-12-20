@@ -5,8 +5,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-inner">
         <div style={{ fontWeight: 800, fontSize: '1.2rem', color: '#2563eb' }}>
-          BUYOra E-Commerce 
-          
+          BUYOra E-Commerce  
         </div>
         <p style={{ fontSize: '0.85rem', color: '#64748b', maxWidth: '500px' }}>
           A full-stack e-commerce project built with React, Spring Boot, Hibernate ORM, and JWT Security.

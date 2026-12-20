@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="footer-tech">
           <span className="tech-tag">React 18</span>
           <span className="tech-tag">Spring Boot 3</span>
-          <span className="tech-tag">Hibernate / JPA</span>
+          <span className="tech-tag">Hibernate / JPA,j</span>
           <span className="tech-tag">Spring Security & JWT</span>
           <span className="tech-tag">H2 Database</span>
           <span className="tech-tag">REST APIs</span>
